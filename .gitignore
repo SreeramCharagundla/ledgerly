@@ -20,3 +20,11 @@ backend/.springBeans
 # Logs
 **/*.log
 /.metadata/
+
+# ===== SQL Server binaries =====
+db/**/*.mdf
+db/**/*.ldf
+db/**/*.ndf
+db/**/*.bak
+db/**/*.trn
+db/mssql/
